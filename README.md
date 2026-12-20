@@ -15,3 +15,7 @@ Cahier d'exercices en ligne de la formation du 17 novembre 2026.
 ## Confidentialité
 
 Toutes les données des exercices sont fictives. Le cahier ne fait aucun appel réseau et n'utilise aucun cookie : la progression et les saisies restent dans le navigateur de chaque participant.
+
+## Autres cahiers
+
+- `dsm-avocats/` — formation Claude des 21 et 22 décembre 2026 : https://sebastienintelligence-prog.github.io/cahier-ia-copilot/dsm-avocats/
