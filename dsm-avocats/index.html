@@ -2789,7 +2789,7 @@ window.FORMATION = {
     "nom": "Cap sur 30 jours",
     "icone": "boussole",
     "lettre": "30",
-    "texte": "Livrable L8 : une tâche, une méthode, un indicateur. Votre plan est dans votre boîte mail."
+    "texte": "Livrable L8 : une tâche dès demain, une suite sur quatre semaines, un indicateur à J+30. Votre plan est dans votre boîte mail."
    },
    "illu": "demain",
    "phases": [
@@ -2806,11 +2806,11 @@ window.FORMATION = {
    "duree": 20,
    "modalite": "Seul",
    "outil": "Votre messagerie",
-   "objectif": "Choisir une tâche, la tester, la mesurer. Vous écrivez votre plan et vous vous l'envoyez par mail : demain matin, il vous attend.",
-   "situation": "Lundi matin, au tour de table, vous avez dit la tâche que vous ne vouliez plus faire à la main. C'est elle, votre premier test. Une seule tâche, précise, faisable dès demain.",
+   "objectif": "Construire votre plan des 30 prochains jours : la tâche que vous confiez à Claude dès demain, ce que vous élargissez ensuite, et ce que vous mesurez à J+30. Vous vous l'envoyez par mail.",
+   "situation": "Lundi matin, au tour de table, vous avez dit la tâche que vous ne vouliez plus faire à la main. C'est votre point de départ dès demain. Puis, semaine après semaine, vous élargissez : une deuxième tâche, le partage avec vos associés. Et à J+30, vous faites le point chiffres en main.",
    "etapes": [
     {
-     "t": "Complétez les trois lignes. Votre plan s'assemble.",
+     "t": "Complétez les quatre lignes, de demain à J+30. Votre plan s'assemble.",
      "atelier": true
     },
     {
@@ -2820,17 +2820,17 @@ window.FORMATION = {
      "t": "Gardez une trace de vos deux jours : menu « Mes deux jours », puis le bouton « Enregistrer en PDF ou imprimer ». Le PDF reprend vos badges, votre dossier et votre plan."
     },
     {
-     "t": "En option : demandez à Claude de transformer votre plan en quatre semaines.",
+     "t": "En option : demandez à Claude de détailler votre plan semaine par semaine.",
      "p": 0
     }
    ],
    "atelier": {
-    "titre": "Mon plan en trois lignes",
+    "titre": "Mon plan en quatre lignes",
     "champs": [
      {
       "id": "tache",
       "lettre": "1",
-      "label": "Dès demain, je confie à Claude…",
+      "label": "Semaine 1, dès demain, je confie à Claude…",
       "defaut": "[une tâche précise]",
       "aide": "Une seule tâche, précise",
       "exemple": "le premier jet des conventions d'honoraires, avec le skill du cabinet",
@@ -2845,9 +2845,18 @@ window.FORMATION = {
       "exemple": "le skill convention-honoraires, dans le Projet « Sociétés », et la relecture avec la check-list"
      },
      {
-      "id": "mesure",
+      "id": "suite",
       "lettre": "3",
-      "label": "Je mesure…",
+      "label": "Semaines 2 à 4, j'élargis…",
+      "defaut": "[une deuxième tâche, le partage avec mes associés]",
+      "aide": "Une deuxième tâche, un Projet ou un skill partagé",
+      "exemple": "les comptes rendus de rendez-vous client, puis je partage le skill et le Projet « Sociétés » avec mes associés",
+      "long": true
+     },
+     {
+      "id": "mesure",
+      "lettre": "4",
+      "label": "À J+30, je mesure…",
       "defaut": "[le temps gagné, la qualité après relecture]",
       "aide": "Le temps avant et après, la qualité",
       "exemple": "le temps passé par convention, avant et après, et le nombre de corrections à la relecture",
@@ -2858,7 +2867,7 @@ window.FORMATION = {
      {
       "titre": "Mon plan à 30 jours",
       "mail": "Mon plan à 30 jours avec Claude",
-      "modele": "Dès demain, je confie à Claude {{tache}}.\nMa méthode : {{methode}}.\nJe mesure : {{mesure}}.\n\nMes réflexes : le compte du cabinet ; le strict nécessaire ; R·C·T ; pas de source vérifiable, pas de réponse utilisée ; Claude prépare, je vérifie et je signe."
+      "modele": "Semaine 1, dès demain, je confie à Claude {{tache}}.\nMa méthode : {{methode}}.\nSemaines 2 à 4, j'élargis : {{suite}}.\nÀ J+30, je mesure : {{mesure}}.\n\nMes réflexes : le compte du cabinet ; le strict nécessaire ; R·C·T ; pas de source vérifiable, pas de réponse utilisée ; Claude prépare, je vérifie et je signe."
      }
     ],
     "boutonExemple": "Voir un exemple"
@@ -2866,7 +2875,7 @@ window.FORMATION = {
    "resultat": "Livrable L8 : votre plan dans votre boîte mail, et le PDF de vos deux jours. Livrable L8 coché : 8 sur 8.",
    "prompts": [
     {
-     "titre": "Option — le plan en quatre semaines",
+     "titre": "Option — le plan semaine par semaine",
      "texte": "Voici mon plan à 30 jours avec Claude. Découpe-le en quatre semaines : ce que je teste, ce que je mesure, ce que je partage avec mes associés. Une ligne par semaine, et un point d'étape à 30 jours. Mon plan :"
     }
    ],
